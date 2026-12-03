@@ -74,6 +74,12 @@
 
 开发基线为 Java 17、Forge 47.4.10、Curios Forge 5.14.1+1.20.1。构建使用仓库内的 Gradle Wrapper。Windows 运行 `gradlew.bat build` 生成可安装 JAR，运行 `gradlew.bat runGameTestServer` 执行服务端回归。测试用品和测试槽位只进入开发环境。安装时，将发布 JAR 与对应的 Curios Forge 放入客户端及服务端的 `mods` 目录。玩家可以在创造模式的功能性方块标签页取出合成台。
 
+### 发布页面与图片来源
+
+CurseForge 项目编号为 `1846978`。项目图标使用 Minecraft 客户端对 `infinitecurios:crafting_station` 的实际物品渲染，完整取出带透明背景的画面，保留台腿与搁板之间的空隙。[原始图标](releases/curseforge/project-icon.png) · [CurseForge 项目](https://www.curseforge.com/minecraft/mc-mods/infinite-curios-crafting-station)
+
+Modrinth 项目编号为 `zuKobazK`，1.0.0 MIT 安装包的版本编号为 `TFRgprTx`。该站图标截自原版工作台的配方输入格，展示八块橡木板和一颗下界之星。页面用实机截图展示佩戴及联动效果。项目已披露 AI 参与代码、游戏内方块模型与两张像素纹理、项目文案，并按凭链接访问的方式送审。[原版配方图标](releases/modrinth/project-icon.png) · [Modrinth 版本](https://modrinth.com/mod/infinite-curios-crafting-station/version/TFRgprTx)
+
 ### 验证记录
 
 早期 1.0.0 旧包的 SHA-256 为 `9FC0C08924EB886D07CAB8D7F5C170D51B62AAE1DF826896EF7D116F05A80859`。其后的兼容修复曾以 1.1.0 标识构建并实测，该测试包的 SHA-256 为 `78D75D576DB0BA060B1E5ECE2FBD98A1B1B2B9CA15F49E43C8E1A06970BBBF85`。标有 1.1.0 的历史报告、日志和截图沿用测试时的标识与哈希。[历史测试档案](docs/verification/1.1.0/README.md)

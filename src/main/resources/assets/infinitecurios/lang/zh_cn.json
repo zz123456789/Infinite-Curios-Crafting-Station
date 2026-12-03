@@ -1,0 +1,7 @@
+{
+  "block.infinitecurios.crafting_station": "饰品无限合成台",
+  "item.infinitecurios.fused_curio": "融合饰品",
+  "tooltip.infinitecurios.page": "第 %1$s / %2$s 页 · 滚轮翻页",
+  "tooltip.infinitecurios.sync_limit": "融合结果超出游戏的单件物品同步限制。",
+  "tooltip.infinitecurios.switch_spellbook": "空手右键此格，切换要铭刻的法术书。"
+}

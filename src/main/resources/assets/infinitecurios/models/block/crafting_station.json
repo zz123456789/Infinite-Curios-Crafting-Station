@@ -1,0 +1,84 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/dark_oak_planks",
+    "wood": "minecraft:block/dark_oak_planks",
+    "end": "minecraft:block/stripped_dark_oak_log_top",
+    "joinery": "infinitecurios:block/station_joinery",
+    "top": "infinitecurios:block/station_inlay"
+  },
+  "elements": [
+    {
+      "name": "Inlaid work surface",
+      "from": [0, 12, 0], "to": [16, 16, 16],
+      "faces": {
+        "down": { "texture": "#wood" },
+        "up": { "texture": "#top" },
+        "north": { "uv": [0, 0, 16, 4], "texture": "#joinery" },
+        "south": { "uv": [0, 0, 16, 4], "texture": "#joinery" },
+        "east": { "uv": [0, 0, 16, 4], "texture": "#joinery" },
+        "west": { "uv": [0, 0, 16, 4], "texture": "#joinery" }
+      }
+    },
+    {
+      "name": "Lower shelf",
+      "from": [2, 3, 2], "to": [14, 5, 14],
+      "faces": {
+        "down": { "texture": "#wood" },
+        "up": { "texture": "#wood" },
+        "north": { "texture": "#wood" },
+        "south": { "texture": "#wood" },
+        "east": { "texture": "#wood" },
+        "west": { "texture": "#wood" }
+      }
+    },
+    {
+      "name": "Northwest post",
+      "from": [1, 0, 1], "to": [4, 12, 4],
+      "faces": {
+        "down": { "texture": "#end" },
+        "up": { "texture": "#end" },
+        "north": { "uv": [0, 4, 3, 16], "texture": "#joinery" },
+        "south": { "uv": [0, 4, 3, 16], "texture": "#joinery" },
+        "east": { "uv": [0, 4, 3, 16], "texture": "#joinery" },
+        "west": { "uv": [0, 4, 3, 16], "texture": "#joinery" }
+      }
+    },
+    {
+      "name": "Northeast post",
+      "from": [12, 0, 1], "to": [15, 12, 4],
+      "faces": {
+        "down": { "texture": "#end" },
+        "up": { "texture": "#end" },
+        "north": { "uv": [3, 4, 6, 16], "texture": "#joinery" },
+        "south": { "uv": [3, 4, 6, 16], "texture": "#joinery" },
+        "east": { "uv": [3, 4, 6, 16], "texture": "#joinery" },
+        "west": { "uv": [3, 4, 6, 16], "texture": "#joinery" }
+      }
+    },
+    {
+      "name": "Southwest post",
+      "from": [1, 0, 12], "to": [4, 12, 15],
+      "faces": {
+        "down": { "texture": "#end" },
+        "up": { "texture": "#end" },
+        "north": { "uv": [3, 4, 6, 16], "texture": "#joinery" },
+        "south": { "uv": [3, 4, 6, 16], "texture": "#joinery" },
+        "east": { "uv": [3, 4, 6, 16], "texture": "#joinery" },
+        "west": { "uv": [3, 4, 6, 16], "texture": "#joinery" }
+      }
+    },
+    {
+      "name": "Southeast post",
+      "from": [12, 0, 12], "to": [15, 12, 15],
+      "faces": {
+        "down": { "texture": "#end" },
+        "up": { "texture": "#end" },
+        "north": { "uv": [0, 4, 3, 16], "texture": "#joinery" },
+        "south": { "uv": [0, 4, 3, 16], "texture": "#joinery" },
+        "east": { "uv": [0, 4, 3, 16], "texture": "#joinery" },
+        "west": { "uv": [0, 4, 3, 16], "texture": "#joinery" }
+      }
+    }
+  ]
+}

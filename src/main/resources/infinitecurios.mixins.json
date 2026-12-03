@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.infinitecurios.fusion.mixin",
+  "plugin": "dev.infinitecurios.compat.OptionalMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "CurioValidationMixin",
+    "CurioQueriesMixin",
+    "LegacyCurioQueryMixin",
+    "CurioReadChecksMixin",
+    "ArtifactsHandVisibilityMixin",
+    "ElytraSlotMixin",
+    "BotaniaManaMixin",
+    "BotaniaBlasterMixin",
+    "IronSpellSelectionMixin",
+    "IronSpellCastingMixin",
+    "IronQuickCastMixin",
+    "IronInscriptionMenuMixin",
+    "RelicsContainerMixin",
+    "RelicsEquippedMixin"
+  ],
+  "client": ["ArtifactsArmRenderMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

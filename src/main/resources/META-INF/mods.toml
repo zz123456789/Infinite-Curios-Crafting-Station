@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+
+[[mods]]
+modId="infinitecurios"
+version="${file.jarVersion}"
+displayName="Infinite Curios Crafting Station / 饰品无限合成台"
+description='''Combine Curios accessories at the Infinite Curios Crafting Station. 融合多个饰品，在一个栏位中佩戴。'''
+
+[[dependencies.infinitecurios]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.10,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.infinitecurios]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.infinitecurios]]
+modId="curios"
+mandatory=true
+versionRange="[5.14.1,6)"
+ordering="AFTER"
+side="BOTH"

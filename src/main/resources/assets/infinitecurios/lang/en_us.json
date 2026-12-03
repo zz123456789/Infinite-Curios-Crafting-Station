@@ -1,0 +1,7 @@
+{
+  "block.infinitecurios.crafting_station": "Infinite Curios Crafting Station",
+  "item.infinitecurios.fused_curio": "Fused Curio",
+  "tooltip.infinitecurios.page": "%1$s / %2$s · Scroll to turn page",
+  "tooltip.infinitecurios.sync_limit": "This fusion exceeds Minecraft’s item data limit.",
+  "tooltip.infinitecurios.switch_spellbook": "Right-click this slot with an empty cursor to switch spellbooks."
+}

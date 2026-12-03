@@ -1,0 +1,68 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+group = 'dev.infinitecurios'
+version = '1.0.0'
+base.archivesName = 'infinitecurios-1.20.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// GameTest fixtures are loaded only in the development test server.
+sourceSets {
+    gameTest {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            args '--mixin.config', 'infinitecurios.mixins.json'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', file('build/createSrgToMcp/output.srg').absolutePath
+            mods {
+                infinitecurios { source sourceSets.main }
+            }
+        }
+        client {}
+        server { args '--nogui' }
+        gameTestServer {
+            workingDirectory project.file('build/gameTestRun')
+            property 'forge.enabledGameTestNamespaces', 'infinitecurios'
+            mods { infinitecurios { source sourceSets.gameTest } }
+        }
+    }
+}
+
+repositories {
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'Modrinth'
+                url = 'https://api.modrinth.com/maven'
+            }
+        }
+        filter { includeGroup 'maven.modrinth' }
+    }
+    maven {
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.10'
+    implementation fg.deobf('top.theillusivec4.curios:curios-forge:5.14.1+1.20.1')
+    compileOnly('maven.modrinth:irons-spells-n-spellbooks:cBUZsds9') { transitive = false }
+    compileOnly('maven.modrinth:relics-mod:C7tM1LJR') { transitive = false }
+}
+
+jar {
+    from('LICENSE')
+    manifest.attributes('Implementation-Version': project.version, 'MixinConfigs': 'infinitecurios.mixins.json')
+    finalizedBy 'reobfJar'
+}

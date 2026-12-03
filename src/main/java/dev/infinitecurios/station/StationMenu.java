@@ -16,6 +16,9 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.state.BlockState;
 
 public final class StationMenu extends ItemCombinerMenu {
+    // Remove the title band from the vanilla smithing layout on both sides of the connection.
+    static final int HEADER_TRIM = 34;
+    static final int WORK_ROW_Y = 47 - HEADER_TRIM;
     private final DataSlot syncLimitReached = DataSlot.standalone();
 
     public StationMenu(int id, Inventory inventory) {
@@ -34,10 +37,19 @@ public final class StationMenu extends ItemCombinerMenu {
     @Override
     protected ItemCombinerMenuSlotDefinition createInputSlotDefinitions() {
         return ItemCombinerMenuSlotDefinition.create()
-                .withSlot(0, 27, 47, this::canMoveIntoInputSlots)
-                .withSlot(1, 76, 47, this::canMoveIntoInputSlots)
-                .withResultSlot(2, 134, 47)
+                .withSlot(0, 27, WORK_ROW_Y, this::canMoveIntoInputSlots)
+                .withSlot(1, 76, WORK_ROW_Y, this::canMoveIntoInputSlots)
+                .withResultSlot(2, 134, WORK_ROW_Y)
                 .build();
+    }
+
+    @Override
+    protected Slot addSlot(Slot slot) {
+        // ItemCombinerMenu creates the inventory and hotbar at fixed vanilla coordinates.
+        if (slot.container instanceof Inventory) {
+            slot = new Slot(slot.container, slot.getContainerSlot(), slot.x, slot.y - HEADER_TRIM);
+        }
+        return super.addSlot(slot);
     }
 
     @Override

@@ -2,7 +2,7 @@
 
 Wear a ring and a necklace in one Curios slot. The crafting station fuses both accessories into one item that fits in either slot. Take it back to the station to add a third accessory, or fuse two finished pieces together.
 
-![A five-part accessory in the output slot of the crafting station](docs/verification/multi-fusion/05-five-parts.png)
+![Two accessories and their fusion preview in the crafting station](docs/station-screen.png)
 
 ## Crafting and equipping
 

@@ -24,7 +24,7 @@
 | Release type / display name | Release / Infinite Curios Crafting Station 1.0.0 |
 | 此次 CurseForge 提交 | [文件 9972093](https://authors.curseforge.com/#/projects/1846978/files/9972093)，包内许可证字段为 All Rights Reserved |
 | CurseForge 文件 9972093 的 SHA-256 | `7144178411326E88589DA3EF0019B3323F31CEFEAA6934FB9ED0C6F9ABF5DD1D` |
-| 本地和 Modrinth 的 MIT 构建 | [infinitecurios-1.20.1-1.0.0.jar](../infinitecurios-1.20.1-1.0.0.jar)，SHA-256 为 `EB238EDAE30513BBBAA49014FB5506FCF74BA1AD0C46076E858248050880CC5F` |
+| 首次提交 Modrinth 的 MIT 构建 | [Modrinth 版本 TFRgprTx](https://modrinth.com/mod/infinite-curios-crafting-station/version/TFRgprTx)，SHA-256 为 `EB238EDAE30513BBBAA49014FB5506FCF74BA1AD0C46076E858248050880CC5F` |
 
 ## Summary
 

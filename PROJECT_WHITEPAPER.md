@@ -76,9 +76,9 @@
 
 ### 发布页面与图片来源
 
-CurseForge 项目编号为 `1846978`。项目图标使用 Minecraft 客户端对 `infinitecurios:crafting_station` 的实际物品渲染，完整取出带透明背景的画面，保留台腿与搁板之间的空隙。[原始图标](releases/curseforge/project-icon.png) · [CurseForge 项目](https://www.curseforge.com/minecraft/mc-mods/infinite-curios-crafting-station)
+本模组唯一的正式图标是 Minecraft 客户端中 `infinitecurios:crafting_station` 的完整透明物品图。发布时沿用同一张 512 × 512 PNG，保留台面、台腿、搁板及其间的透明空隙。CurseForge 项目 `1846978` 已使用此图。[正式图标原图](releases/curseforge/project-icon.png) · [CurseForge 项目](https://www.curseforge.com/minecraft/mc-mods/infinite-curios-crafting-station)
 
-Modrinth 项目编号为 `zuKobazK`，1.0.0 MIT 安装包的版本编号为 `TFRgprTx`。该站图标截自原版工作台的配方输入格，展示八块橡木板和一颗下界之星。页面用实机截图展示佩戴及联动效果。项目已披露 AI 参与代码、游戏内方块模型与两张像素纹理、项目文案，并按凭链接访问的方式送审。[原版配方图标](releases/modrinth/project-icon.png) · [Modrinth 版本](https://modrinth.com/mod/infinite-curios-crafting-station/version/TFRgprTx)
+Modrinth 项目 `zuKobazK` 首次送审时使用了原版配方截图。正式图标中的合成台模型与两张像素纹理由 AI 制作，Modrinth 内容规则第 6.2 条限制在项目页面使用从生成式 AI 输出衍生的图片。2026 年 12 月 3 日已将透明原图和素材来源提交给项目审核团队，请其确认该图能否用于图标。等候答复期间，该站保留配方截图。首次送审的 1.0.0 MIT 版本为 `TFRgprTx`，页面以实机截图展示佩戴及联动效果，并披露 AI 参与代码、美术和文案。[首次送审的配方截图](releases/modrinth/recipe-screenshot.png) · [Modrinth 内容规则](https://modrinth.com/legal/rules) · [Modrinth 版本](https://modrinth.com/mod/infinite-curios-crafting-station/version/TFRgprTx)
 
 ### 验证记录
 

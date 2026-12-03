@@ -1,0 +1,6 @@
+[22:24:46] [Server thread/INFO] [de.ic.re.pr.SpellbookProbe/]: BOOK_RESEARCH adapter=false forge=47.4.10 curios=5.14.1+1.20.1 irons=1.20.1-3.16.4 release=1.0.0
+[22:24:46] [Server thread/INFO] [de.ic.re.pr.SpellbookProbe/]: BOOK_RESEARCH case=bareBook choices=[irons_spellbooks:firebolt@1:spellbook]
+[22:24:46] [Server thread/INFO] [de.ic.re.pr.SpellbookProbe/]: BOOK_RESEARCH castCase=bareBook selected=spellbook spell=irons_spellbooks:firebolt accepted=true manaBefore=100 manaAfter=90.0 firebolts=1 icicles=0
+[22:24:46] [Server thread/INFO] [de.ic.re.pr.SpellbookProbe/]: BOOK_RESEARCH case=spellbook choices=[]
+[22:24:46] [Server thread/INFO] [de.ic.re.pr.SpellbookProbe/]: BOOK_RESEARCH case=ring choices=[]
+[22:24:46] [Server thread/INFO] [de.ic.re.pr.SpellbookProbe/]: BOOK_RESEARCH PASS

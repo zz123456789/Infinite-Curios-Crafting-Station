@@ -1,0 +1,41 @@
+[20:40:22] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION mod=forge version=47.4.10
+[20:40:22] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION mod=curios version=5.14.1+1.20.1
+[20:40:22] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION mod=infinitecurios version=1.0.0
+[20:40:22] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION mod=irons_spellbooks version=1.20.1-3.16.4
+[20:40:22] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION mod=esoteric_spell version=1.3.9
+[20:40:22] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION mod=dream_relics version=1.0.3-forge+mc1.20.1
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION single=irons_spellbooks:mana_ring slot=ring attributes={irons_spellbooks:max_mana=100.0->200.0}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=standalone removal attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION single=irons_spellbooks:heavy_chain_necklace slot=necklace attributes={irons_spellbooks:spell_resist=1.0->1.15}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=standalone removal attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION single=esoteric_spell:rising_inolia_ring slot=head attributes={esoteric_spell:esoteric_magic_resist=1.0->1.1, esoteric_spell:esoteric_spell_power=1.0->1.1, irons_spellbooks:cast_time_reduction=1.0->2.0, irons_spellbooks:cooldown_reduction=1.0->1.4, irons_spellbooks:mana_regen=1.0->1.4, irons_spellbooks:max_mana=100.0->1210.0, irons_spellbooks:spell_power=1.0->1.6, irons_spellbooks:spell_resist=1.0->1.4, minecraft:generic.armor=0.0->4.8, minecraft:generic.armor_toughness=0.0->4.8, minecraft:generic.knockback_resistance=0.0->1.0, minecraft:generic.max_health=20.0->33.0, minecraft:generic.movement_speed=0.10000000149011612->0.11000000163912774}, mayFly=true
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=standalone removal attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=three-original removal attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION menuTake components=[irons_spellbooks:mana_ring, irons_spellbooks:heavy_chain_necklace] inputsEmpty=true
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=pair ring attributes={irons_spellbooks:max_mana=100.0->200.0, irons_spellbooks:spell_resist=1.0->1.15}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=pair removed ring attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=pair necklace attributes={irons_spellbooks:max_mana=100.0->200.0, irons_spellbooks:spell_resist=1.0->1.15}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=pair removed necklace attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION menuTake components=[irons_spellbooks:mana_ring, irons_spellbooks:heavy_chain_necklace, esoteric_spell:rising_inolia_ring] inputsEmpty=true
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=triple (item NBT reloaded) ring attributes={esoteric_spell:esoteric_magic_resist=1.0->1.1, esoteric_spell:esoteric_spell_power=1.0->1.1, irons_spellbooks:cast_time_reduction=1.0->2.0, irons_spellbooks:cooldown_reduction=1.0->1.4, irons_spellbooks:mana_regen=1.0->1.4, irons_spellbooks:max_mana=100.0->1320.0, irons_spellbooks:spell_power=1.0->1.6, irons_spellbooks:spell_resist=1.0->1.5499999999999998, minecraft:generic.armor=0.0->4.8, minecraft:generic.armor_toughness=0.0->4.8, minecraft:generic.knockback_resistance=0.0->1.0, minecraft:generic.max_health=20.0->33.0, minecraft:generic.movement_speed=0.10000000149011612->0.11000000163912774}, mayFly=true
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=triple removed ring attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=triple (item NBT reloaded) necklace attributes={esoteric_spell:esoteric_magic_resist=1.0->1.1, esoteric_spell:esoteric_spell_power=1.0->1.1, irons_spellbooks:cast_time_reduction=1.0->2.0, irons_spellbooks:cooldown_reduction=1.0->1.4, irons_spellbooks:mana_regen=1.0->1.4, irons_spellbooks:max_mana=100.0->1320.0, irons_spellbooks:spell_power=1.0->1.6, irons_spellbooks:spell_resist=1.0->1.5499999999999998, minecraft:generic.armor=0.0->4.8, minecraft:generic.armor_toughness=0.0->4.8, minecraft:generic.knockback_resistance=0.0->1.0, minecraft:generic.max_health=20.0->33.0, minecraft:generic.movement_speed=0.10000000149011612->0.11000000163912774}, mayFly=true
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=triple removed necklace attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=triple (item NBT reloaded) head attributes={esoteric_spell:esoteric_magic_resist=1.0->1.1, esoteric_spell:esoteric_spell_power=1.0->1.1, irons_spellbooks:cast_time_reduction=1.0->2.0, irons_spellbooks:cooldown_reduction=1.0->1.4, irons_spellbooks:mana_regen=1.0->1.4, irons_spellbooks:max_mana=100.0->1320.0, irons_spellbooks:spell_power=1.0->1.6, irons_spellbooks:spell_resist=1.0->1.5499999999999998, minecraft:generic.armor=0.0->4.8, minecraft:generic.armor_toughness=0.0->4.8, minecraft:generic.knockback_resistance=0.0->1.0, minecraft:generic.max_health=20.0->33.0, minecraft:generic.movement_speed=0.10000000149011612->0.11000000163912774}, mayFly=true
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION stage=triple removed head attributes={}, mayFly=false
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION attributeFlightSuite=PASS
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION astral state=bare targetArmor=20 source=player_attack raw=10 actual=4.0
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION astral state=original targetArmor=20 source=player_attack raw=10 actual=8.4
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION astral state=originalRemoved targetArmor=20 source=player_attack raw=10 actual=4.0
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION menuTake components=[irons_spellbooks:mana_ring, dream_relics:astral_necklace] inputsEmpty=true
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION astral state=fused-necklace targetArmor=20 source=player_attack raw=10 actual=8.4
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION astral state=removed-necklace targetArmor=20 source=player_attack raw=10 actual=4.0
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION astral state=fused-ring targetArmor=20 source=player_attack raw=10 actual=8.4
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION astral state=removed-ring targetArmor=20 source=player_attack raw=10 actual=4.0
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION astralArmorPenetrationSuite=PASS
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION spellWheel single=irons_spellbooks:copper_spell_book spells=[irons_spellbooks:firebolt]
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION menuTake components=[irons_spellbooks:copper_spell_book, irons_spellbooks:mana_ring] inputsEmpty=true
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION spellWheel fusedSlot=spellbook expected=[irons_spellbooks:firebolt] actual=[]
+[20:40:23] [Server thread/INFO] [de.in.pr.IronFusionProbe/]: IRON_FUSION spellWheel fusedSlot=ring expected=[irons_spellbooks:firebolt] actual=[]
+[20:40:23] [Server thread/ERROR] [de.in.pr.IronFusionProbe/]: IRON_FUSION FAIL
+java.lang.AssertionError: The spell selector lost a fused copper book spell

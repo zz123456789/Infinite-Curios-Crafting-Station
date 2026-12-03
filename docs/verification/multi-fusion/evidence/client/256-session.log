@@ -1,0 +1,12 @@
+stage=receive
+original transferred from 256-leaves.nbt without new crafting, server and client all 256 checked by source ID and TestSourceIndex
+stage=point
+stage=first
+first page [融合饰品, 水下呼吸戒指, 栏位: 戒指, , §7穿戴在戒指栏时：, §9获得水下呼吸效果, 第 1 / 256 页 · 滚轮翻页]
+stage=wheel
+capture=13-chain-first pixels=1440x900
+stage=last
+last page, one upward wheel, source index 255: [融合饰品, 抗火戒指, 栏位: 戒指, , §7穿戴在戒指栏时：, §9获得火焰免疫效果, 第 256 / 256 页 · 滚轮翻页]
+stage=finish
+capture=14-chain-last pixels=1440x900
+PASS archive identity, original order, client sync and mouse-wheel wrap 1/256 -> 256/256.

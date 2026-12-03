@@ -1,0 +1,23 @@
+BOTANIA_PROBE release=1.1.0 phase=first-launch actual PlayerList player 12341234-1234-4123-8123-123412341234
+BOTANIA_PROBE empty providers=0 burstEntities=0 mana=0->0->0 recharge=0 lavaDamage=6.0 reach=4.5
+BOTANIA_PROBE separate-originals providers=1 burstEntities=1 mana=500->380->387 recharge=7 lavaDamage=0.0 reach=8.0
+BOTANIA_PROBE fusion-ring providers=1 burstEntities=1 mana=500->380->387 recharge=7 lavaDamage=0.0 reach=8.0
+BOTANIA_PROBE fusion-necklace providers=1 burstEntities=1 mana=500->380->387 recharge=7 lavaDamage=0.0 reach=8.0
+BOTANIA_PROBE PASS phase one, saved equipped player for separate process
+BOTANIA_PROBE release=1.1.0 phase=reopened-world actual PlayerList player 12341234-1234-4123-8123-123412341234
+BOTANIA_PROBE world-reload-necklace providers=1 burstEntities=1 mana=387->267->274 recharge=7 lavaDamage=0.0 reach=8.0
+BOTANIA_PROBE removed-in-inventory providers=0 burstEntities=0 mana=0->0->0 recharge=0 lavaDamage=6.0 reach=4.5
+BOTANIA_PROBE PASS real world reload, then removed with all three originals intact
+BOTANIA_PROBE release=1.1.0 actual client use, unchanged mana tablet, same position and heading
+BOTANIA_PROBE client trial=0 instant horizontal impulse=0.10000000149011612
+BOTANIA_PROBE empty burstEntities=1 sourceMana=500->380 horizontalImpulse=0.10000000149011612
+BOTANIA_PROBE client trial=1 instant horizontal impulse=0.0
+BOTANIA_PROBE raw-belt burstEntities=1 sourceMana=500->380 horizontalImpulse=0.0
+BOTANIA_PROBE client trial=2 instant horizontal impulse=0.0
+BOTANIA_PROBE captured client frame with tracked mana burst at distance 1.8194505
+BOTANIA_PROBE fusion-belt burstEntities=1 sourceMana=500->380 horizontalImpulse=0.0
+BOTANIA_PROBE client trial=3 instant horizontal impulse=0.0
+BOTANIA_PROBE fusion-ring burstEntities=1 sourceMana=500->380 horizontalImpulse=0.0
+BOTANIA_PROBE client trial=4 instant horizontal impulse=0.10000000149011612
+BOTANIA_PROBE removed-in-inventory burstEntities=1 sourceMana=500->380 horizontalImpulse=0.10000000149011612
+BOTANIA_PROBE PASS native client recoil and actual server shots

@@ -1,0 +1,145 @@
+2026-12-02 22:48:19,996 main WARN Advanced terminal features are not available in this environment
+[22:48:20] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[22:48:20] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.19 by Oracle Corporation; OS Windows 11 arch amd64 version 10.0
+[22:48:20] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[22:48:20] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/E:/mod_craft/Infinite%20Curios%20Crafting%20Station/build/relics-trinkets/old-control/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[22:48:20] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file E:\mod_craft\Infinite Curios Crafting Station\build\relics-trinkets\old-control\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.10\fmlcore-1.20.1-47.4.10.jar is missing mods.toml file
+[22:48:20] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file E:\mod_craft\Infinite Curios Crafting Station\build\relics-trinkets\old-control\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.10\javafmllanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[22:48:20] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file E:\mod_craft\Infinite Curios Crafting Station\build\relics-trinkets\old-control\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.10\lowcodelanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[22:48:20] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file E:\mod_craft\Infinite Curios Crafting Station\build\relics-trinkets\old-control\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.10\mclanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[22:48:20] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[22:48:21] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[22:48:21] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[22:48:22] [main/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER
+[22:48:22] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/screens/Screen (java.lang.RuntimeException: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER)
+[22:48:22] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.gui.screens.Screen was not found relics.mixins.json:ScreenMixin
+[22:48:22] [main/WARN] [mixin/]: Error loading class: artifacts/forge/platform/ForgePlatformHelper (java.lang.ClassNotFoundException: artifacts.forge.platform.ForgePlatformHelper)
+[22:48:27] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.10, for MC 1.20.1 with MCP 20230612.114412
+[22:48:27] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.10 Initialized
+[22:48:27] [modloading-worker-0/INFO] [be.fl.ex.ExpandAbility/]: ExpandAbility here, who dis?
+[22:48:27] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file E:\mod_craft\Infinite Curios Crafting Station\build\relics-trinkets\old-control\config\nameless_trinkets-base.toml is not correct. Correcting
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Get New Curios Slot % was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Get New Curios Slot %.new slot probability was corrected from null to its default, 10. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Speed Force Particles was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Speed Force Particles.Show particles? was corrected from null to its default, true. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Get fragments by destroying Trinkets? was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Get fragments by destroying Trinkets?.Get Fragments? was corrected from null to its default, true. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Amount of Trinket Slot Obtainable: was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Amount of Trinket Slot Obtainable:.How many trinket slots? was corrected from null to its default, 2. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Disable FOV disable was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Disable FOV disable.Disable FOV disable? was corrected from null to its default, false. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Starting Trinket Slot quantity was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key Starting Trinket Slot quantity.How many Trinket Slots do you start with? was corrected from null to its default, 1. 
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file E:\mod_craft\Infinite Curios Crafting Station\build\relics-trinkets\old-control\config\curios-common.toml is not correct. Correcting
+[22:48:27] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key slots was corrected from null to its default, []. 
+[22:48:27] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[22:48:27] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.ConnectException: null
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:897) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:142) ~[fmlcore-1.20.1-47.4.10.jar%23118!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:180) ~[fmlcore-1.20.1-47.4.10.jar%23118!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:117) ~[fmlcore-1.20.1-47.4.10.jar%23118!/:?] {}
+Caused by: java.net.ConnectException
+	at jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1107) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:203) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:842) ~[?:?] {}
+Caused by: java.nio.channels.ClosedChannelException
+	at sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:187) ~[java.net.http:?] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:569) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:189) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:842) ~[?:?] {}
+[22:48:28] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[22:48:28] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/E:/mod_craft/Infinite%20Curios%20Crafting%20Station/build/relics-trinkets/old-control/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23117!/assets/.mcassetsroot' uses unexpected schema
+[22:48:28] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/E:/mod_craft/Infinite%20Curios%20Crafting%20Station/build/relics-trinkets/old-control/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23117!/data/.mcassetsroot' uses unexpected schema
+[22:48:29] [main/WARN] [minecraft/Pack]: Missing metadata in pack mod:icc_relic_trinket_probe
+[22:48:29] [main/WARN] [minecraft/MinecraftServer]: Missing data pack mod:icc_relic_trinket_probe
+[22:48:29] [main/ERROR] [minecraft/DedicatedServerProperties]: No key layers in MapLike[{}]
+[22:48:30] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[22:48:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/shrinking_veil: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:48:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/resonant_heart: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:48:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/woundbearer: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:48:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/dying_star: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:48:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/titans_mark: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:48:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/unknown_fragment: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:48:30] [main/INFO] [minecraft/AdvancementList]: Loaded 1321 advancements
+[22:48:30] [main/INFO] [to.th.cu.Curios/]: Loaded 13 curio slots
+[22:48:30] [main/ERROR] [to.th.cu.Curios/]: talisman is not a registered slot type!
+[22:48:30] [main/INFO] [to.th.cu.Curios/]: Loaded 1 curio entities
+[22:48:31] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[22:48:31] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[22:48:31] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[22:48:31] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[22:48:31] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:0
+[22:48:31] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file .\world\serverconfig\forge-server.toml is not correct. Correcting
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.useItemWithDurationZero was corrected from null to its default, false. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file .\world\serverconfig\curios-server.toml is not correct. Correcting
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key keepCurios was corrected from null to its default, DEFAULT. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key menu was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key menu.enableLegacyMenu was corrected from null to its default, false. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key menu.experimental was corrected from null to its default, SimpleCommentedConfig:{}. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key menu.experimental.minimumColumns was corrected from null to its default, 1. 
+[22:48:31] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key menu.experimental.maxSlotsPerPage was corrected from null to its default, 48. 
+[22:48:31] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[22:48:32] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[22:48:32] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[22:48:32] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[22:48:33] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[22:48:33] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[22:48:33] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 1842 ms
+[22:48:33] [Server thread/INFO] [minecraft/DedicatedServer]: Done (2.391s)! For help, type "help"
+[22:48:33] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=all_raw chorusCancel=true equippedLists=2/2 belief=true cast=true invisible=true mobXP=25 orbPickup=true relicXP=5 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=single_0 chorusCancel=true equippedLists=1/1 belief=false cast=false invisible=false mobXP=10 orbPickup=true relicXP=4 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=single_1 chorusCancel=false equippedLists=1/1 belief=true cast=true invisible=false mobXP=10 orbPickup=true relicXP=4 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=single_2 chorusCancel=false equippedLists=0/0 belief=false cast=false invisible=true mobXP=10 orbPickup=false relicXP=0 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=single_3 chorusCancel=false equippedLists=0/0 belief=false cast=false invisible=false mobXP=25 orbPickup=false relicXP=0 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=four_ring chorusCancel=false equippedLists=0/0 belief=false cast=false invisible=true mobXP=25 orbPickup=false relicXP=0 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=four_necklace chorusCancel=false equippedLists=0/0 belief=false cast=false invisible=true mobXP=25 orbPickup=false relicXP=0 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=four_head chorusCancel=false equippedLists=0/0 belief=false cast=false invisible=true mobXP=25 orbPickup=false relicXP=0 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX row=four_trinkets chorusCancel=false equippedLists=0/0 belief=false cast=false invisible=true mobXP=25 orbPickup=false relicXP=0 saved=true
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX_IMPACT slot=raw knockback=0.3961475044488907 underSky=false digCovered=2.0 digSky=1.0 marked=true falling=true shockwaves=1 relicXP=4
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX_IMPACT slot=feet knockback=0.3961475044488907 underSky=false digCovered=2.0 digSky=1.0 marked=false falling=false shockwaves=0 relicXP=0
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX_IMPACT slot=hands knockback=0.3961475044488907 underSky=false digCovered=2.0 digSky=1.0 marked=false falling=false shockwaves=0 relicXP=0
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX_IMPACT slot=trinkets knockback=0.3961475044488907 underSky=false digCovered=2.0 digSky=1.0 marked=false falling=false shockwaves=0 relicXP=0
+[22:48:34] [Server thread/INFO] [ev.re.RelicTrinketProbe/]: RELIC_MATRIX_FINAL failures=[four_ring, four_necklace, four_head, four_trinkets, duplicate references, ice pair feet, ice pair hands, ice pair trinkets]
+[22:48:34] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[22:48:34] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[22:48:34] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[22:48:35] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:48:35] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[22:48:35] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[22:48:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[22:48:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[22:48:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[22:48:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

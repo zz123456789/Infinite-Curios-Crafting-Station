@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="icc_book_session"
+version="1.0.0"
+displayName="ISS real client session verification"

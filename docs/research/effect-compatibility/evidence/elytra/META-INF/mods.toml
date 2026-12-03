@@ -1,0 +1,19 @@
+modLoader="lowcodefml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="iccs_elytra_research"
+version="0.1"
+displayName="ICCS Elytra Slot research adapter"
+[[dependencies.iccs_elytra_research]]
+modId="infinitecurios"
+mandatory=true
+versionRange="[1.0.0,1.0.1)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.iccs_elytra_research]]
+modId="elytraslot"
+mandatory=false
+versionRange="[6.4.4+1.20.1]"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,10 @@
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_RNG fireReplay=true actorRngSeed=12 choices=30 rawHasTag=false
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=standalone_ring worldTick=22 effect=minecraft:fire_resistance nextRoll=2422 remaining=2400 activeDuration=2400 amp=0 activeCount=1
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=standalone_removed worldTick=27 effect=minecraft:fire_resistance nextRoll=2422 remaining=2395 activeDuration=0 amp=-1 activeCount=0
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_in_ring worldTick=30 effect=minecraft:fire_resistance nextRoll=2422 remaining=2392 activeDuration=2392 amp=0 activeCount=1
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_removed_ring worldTick=34 effect=minecraft:fire_resistance nextRoll=2422 remaining=2388 activeDuration=0 amp=-1 activeCount=0
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_in_charm worldTick=37 effect=minecraft:fire_resistance nextRoll=2422 remaining=2385 activeDuration=2385 amp=0 activeCount=1
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_held_effect_cleansed_before_tick worldTick=39 effect=minecraft:fire_resistance nextRoll=2422 remaining=2383 activeDuration=0 amp=-1 activeCount=0
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_held_after_one_living_tick worldTick=39 effect=minecraft:fire_resistance nextRoll=2422 remaining=2383 activeDuration=2383 amp=0 activeCount=1
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_removed_charm worldTick=42 effect=minecraft:fire_resistance nextRoll=2422 remaining=2380 activeDuration=0 amp=-1 activeCount=0
+[20:44:00] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_PASS

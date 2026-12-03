@@ -1,0 +1,17 @@
+Minecraft 1.20.1; Forge client 47.4.20, dedicated server 47.4.10; 127.0.0.1:25933
+Production SHA-256 (same file on both endpoints): 
+78D75D576DB0BA060B1E5ECE2FBD98A1B1B2B9CA15F49E43C8E1A06970BBBF85
+client
+BOOK_SESSION client connecting from net.minecraft.client.gui.screens.TitleScreen
+[23:02:03] [Netty Client IO #0/INFO] [ne.mi.ne.NetworkHooks/]: Connected to a modded server.
+BOOK_SESSION client native wheel.makeSelection and QuickCastPacket sent, index=1 source=spellbook/infinitecurios/ring/0/24f4399d-25aa-4982-86bf-f64580cfdace/1/18e13c3c-45ad-3848-9103-85b17538ca26
+BOOK_SESSION client used real inscription block, interaction=SUCCESS
+BOOK_SESSION client saw icicle book, sent ordinary right-click on native book slot
+BOOK_SESSION client and server agree after click, native screen=io.redspace.ironsspellbooks.gui.inscription_table.InscriptionTableScreen
+BOOK_SESSION PASS real client signed quickcast, both menu endpoints, localized hover; screenshot=1440x900
+server
+[23:02:04] [Server thread/INFO] [minecraft/PlayerList]: BookSession[/127.0.0.1:13151] logged in with entity id 1 at (-5.5, -60.0, 2.5)
+BOOK_SESSION server equipped two books in ring, marker=BlockPos{x=-6, y=-57, z=2}
+BOOK_SESSION server received selected source and physical quick-cast projectile spellbook/infinitecurios/ring/0/24f4399d-25aa-4982-86bf-f64580cfdace/1/18e13c3c-45ad-3848-9103-85b17538ca26 mana=90.0 ownedIcicle=1
+BOOK_SESSION server menu initial=icicle
+BOOK_SESSION server received right-click, resulting book=firebolt

@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="icc_four_mod_probe"
+version="1.0"
+displayName="Four source mods, one crafting station"
+[[dependencies.icc_four_mod_probe]]
+modId="infinitecurios"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.icc_four_mod_probe]]
+modId="relics"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+
+

@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="icc_spellbook_probe"
+version="0.1.0"
+displayName="ISS fusion verification probe (server only)"

@@ -1,0 +1,25 @@
+6D77AE8AD532FDF303390F404B0081B3B4AC4F61E7F1F4B4D4A9077E132DAE4F  curios-forge-5.14.1+1.20.1.jar
+4518779A31B6C2ABB92C98B5AD17EF3D60177DF68626BFC86C44DE2764913C2B  geckolib-forge-1.20.1-4.8.4.jar
+78D75D576DB0BA060B1E5ECE2FBD98A1B1B2B9CA15F49E43C8E1A06970BBBF85  infinitecurios-1.20.1-1.1.0.jar
+61CD9EDDDB7838365DCDDB9BD0CFAFD0D4361DE89EA9ABBFE6F5D54C6B69A70D  irons_lib-1.20.1-2.4.0.jar
+FCB035BB4041D4D9B0288DA31EE770535C51AA6FA1F79476428E50A116DBA20C  irons_spellbooks-1.20.1-3.16.4.jar
+90D9965CB9EFDBDA29FDC5610BE3914CF7008BF5C392FF34F7AB25F96A852691  player-animation-lib-forge-1.0.2-rc1+1.20.jar
+80D360D64FD68B359CD4308902A347C61553899B94D8331C081114F7A11CCE18  verification-spellbook.jar
+
+[22:52:40] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE adapter=false forge=47.4.10 curios=5.14.1+1.20.1 irons=1.20.1-3.16.4 release=1.1.0
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE case=bareBook choices=[irons_spellbooks:firebolt@1:spellbook]
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE castCase=bareBook selected=spellbook spell=irons_spellbooks:firebolt accepted=true manaBefore=100 manaAfter=90.0 firebolts=1 icicles=0
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE case=spellbook choices=[irons_spellbooks:firebolt@1:spellbook/infinitecurios/spellbook/0/5a9e3257-3de1-42a6-bf33-579c8c740150/0/f252513a-2e6a-33df-a4a2-5e3509a4bc0d]
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE castCase=spellbook selected=spellbook/infinitecurios/spellbook/0/5a9e3257-3de1-42a6-bf33-579c8c740150/0/f252513a-2e6a-33df-a4a2-5e3509a4bc0d spell=irons_spellbooks:firebolt accepted=true manaBefore=100 manaAfter=90.0 firebolts=1 icicles=0
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE case=ring choices=[irons_spellbooks:firebolt@1:spellbook/infinitecurios/ring/0/93858f2c-5282-44d8-810f-521c26b21fd0/0/f252513a-2e6a-33df-a4a2-5e3509a4bc0d]
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE castCase=ring selected=spellbook/infinitecurios/ring/0/93858f2c-5282-44d8-810f-521c26b21fd0/0/f252513a-2e6a-33df-a4a2-5e3509a4bc0d spell=irons_spellbooks:firebolt accepted=true manaBefore=100 manaAfter=90.0 firebolts=1 icicles=0
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE nativeInscription select=second slot=ring blockPickupShiftSwapThrowClone=true extract=icicle@1 inscribe=icicle@2 consumed=1 duplicateBooks=0
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE twoBooksSavedAndReloaded=[irons_spellbooks:firebolt@1:spellbook/infinitecurios/ring/0/69be7391-a254-42e7-84aa-a8f6ae5e01e6/0/f252513a-2e6a-33df-a4a2-5e3509a4bc0d, irons_spellbooks:icicle@2:spellbook/infinitecurios/ring/0/69be7391-a254-42e7-84aa-a8f6ae5e01e6/1/4980d9c1-99f8-3e76-8767-e69fda681e86] removedLookup=empty
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE nativeUnqualifiedBookGetterWithTwoBooksInRing=null
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE castCase=two-books-ring/first selected=spellbook/infinitecurios/ring/0/69be7391-a254-42e7-84aa-a8f6ae5e01e6/0/f252513a-2e6a-33df-a4a2-5e3509a4bc0d spell=irons_spellbooks:firebolt accepted=true manaBefore=100 manaAfter=90.0 firebolts=1 icicles=0
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE castCase=two-books-ring/second selected=spellbook/infinitecurios/ring/0/69be7391-a254-42e7-84aa-a8f6ae5e01e6/1/4980d9c1-99f8-3e76-8767-e69fda681e86 spell=irons_spellbooks:icicle accepted=true manaBefore=100 manaAfter=88.0 firebolts=0 icicles=1
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE sameSpellDifferentLevels choices=[irons_spellbooks:firebolt@2:spellbook/infinitecurios/spellbook/0/012d67cf-4306-49ef-a46f-3712e091489c/1/353e8c1e-8351-337f-bb93-f93804368732]
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE nativeBookCycle=stronger,empty,weaker blankBookInscribe=icicle@1 noDuplicate=true
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE legacyIdMigrated=52dc5f3c-dd4f-44bb-8365-b2ad9c94c5f2 sparseOrdinal=1 networkShare=true staleSameSlotSameBookCast=false staleQuick=false unsignedQuick=false liveQuickMana=90.0 firebolts=1 replacedOpenTable=noOverwriteOrDupe
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE quotaBoundary=2095204 legacyReadable=true legacyAssignmentDeferred=true overLimitPreview=blocked belowLimitAssignedAndReadable=true
+[22:52:41] [Server thread/INFO] [de.ic.ve.bo.SpellbookProbe/]: BOOK_RELEASE PASS

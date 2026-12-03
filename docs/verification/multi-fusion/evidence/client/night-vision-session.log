@@ -1,0 +1,39 @@
+stage=prepare
+stage=baseline
+empty baseline Reading[nv=false, duration=0, sky=0, light=1, skyVisible=false, water=false, x=80.5, y=20.0, z=82.65, time=6000, item=empty, contents=[], reach=4.5, fortune=0]
+stage=start-equip
+capture=10-cave-empty size=1440x900
+stage=equip
+stage=settle-equipped
+stage=read-equip
+raw same physical charm[0] Reading[nv=true, duration=309, sky=0, light=1, skyVisible=false, water=false, x=80.5, y=20.0, z=82.65, time=6000, item=enigmaticlegacy:mining_charm, contents=[], reach=6.65, fortune=1] clientNight=true
+stage=close-for-photo
+capture=11a-raw-charm-equipped size=1440x900
+stage=cave-shot
+stage=remove
+capture=11-raw-charm-cave size=1440x900
+stage=unequip
+stage=clear-baseline
+stage=read-empty
+unequipped baseline after raw Reading[nv=false, duration=0, sky=0, light=1, skyVisible=false, water=false, x=80.5, y=20.0, z=82.65, time=6000, item=empty, contents=[], reach=4.5, fortune=0] clientNight=false
+stage=open-station
+stage=craft
+stage=result
+stage=verify-craft
+stage=store-fusion
+station ordinary menu take consumed raw charm and golden ring, stored originals [enigmaticlegacy:mining_charm, enigmaticlegacy:golden_ring]
+stage=start-equip
+stage=equip
+stage=settle-equipped
+stage=read-equip
+fusion same physical charm[0] Reading[nv=false, duration=0, sky=0, light=1, skyVisible=false, water=false, x=80.5, y=20.0, z=82.65, time=6000, item=infinitecurios:fused_curio, contents=[enigmaticlegacy:mining_charm, enigmaticlegacy:golden_ring], reach=6.65, fortune=1] clientNight=false
+stage=close-for-photo
+capture=12a-fused-charm-equipped size=1440x900
+stage=cave-shot
+stage=remove
+capture=12-fused-charm-cave size=1440x900
+stage=unequip
+stage=clear-baseline
+stage=read-empty
+unequipped baseline after fusion Reading[nv=false, duration=0, sky=0, light=1, skyVisible=false, water=false, x=80.5, y=20.0, z=82.65, time=6000, item=empty, contents=[], reach=4.5, fortune=0] clientNight=false
+PASS matched world comparison; actual original and actual station fusion; expired native effect before case two.

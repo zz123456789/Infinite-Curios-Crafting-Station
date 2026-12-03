@@ -1,0 +1,66 @@
+stage=prepare
+server baseline maxHealth=20.0 mayfly=false
+client useItemOn placed station at BlockPos{x=18, y=-60, z=-10}
+stage=place
+stage=open
+capture=01-workstation pixels=1440x900
+stage=load-pair
+stage=preview
+server preview synced round=1 order=[artifacts:crystal_heart, all_is_random:random_ring]
+stage=take
+capture=02-two-parts pixels=1440x900
+stage=confirm
+stage=logged
+server take round=1 inputs=empty result=empty cursor=empty stored=[artifacts:crystal_heart, all_is_random:random_ring]
+stage=load-pair
+stage=preview
+server preview synced round=2 order=[artifacts:crystal_heart, all_is_random:random_ring, potentially_useful_accessories:palm_pavilion]
+stage=take
+capture=03-three-parts pixels=1440x900
+stage=confirm
+stage=logged
+server take round=2 inputs=empty result=empty cursor=empty stored=[artifacts:crystal_heart, all_is_random:random_ring, potentially_useful_accessories:palm_pavilion]
+stage=load-pair
+stage=preview
+server preview synced round=3 order=[spiritual_trinkets:angels_blessing, dream_relics:astral_necklace]
+stage=take
+capture=04-second-pair pixels=1440x900
+stage=confirm
+stage=logged
+server take round=3 inputs=empty result=empty cursor=empty stored=[spiritual_trinkets:angels_blessing, dream_relics:astral_necklace]
+stage=load-pair
+stage=preview
+server preview synced round=4 order=[artifacts:crystal_heart, all_is_random:random_ring, potentially_useful_accessories:palm_pavilion, spiritual_trinkets:angels_blessing, dream_relics:astral_necklace]
+stage=take
+capture=05-five-parts pixels=1440x900
+stage=confirm
+stage=logged
+server take round=4 inputs=empty result=empty cursor=empty stored=[artifacts:crystal_heart, all_is_random:random_ring, potentially_useful_accessories:palm_pavilion, spiritual_trinkets:angels_blessing, dream_relics:astral_necklace]
+stage=pages
+page=1/5 text=[融合饰品, 生命水晶, 栏位: 腰带, 增加装备者的最大生命值, , 佩戴腰带时：, +10 最大生命值, 第 1 / 5 页 · 滚轮翻页]
+stage=scroll
+capture=06-first-page pixels=1440x900
+stage=pages
+page=2/5 text=[融合饰品, 随机·戒指, 栏位: 戒指, 装备后获得固定持续 2 分钟的随机药水效果，到期立即重随机, 效果时间不受其它增减影响，提前清除也会立即补回, 一切皆随机！, 第 2 / 5 页 · 滚轮翻页]
+stage=scroll
+capture=06b-second-page pixels=1440x900
+stage=pages
+page=3/5 text=[融合饰品, 掌中楼阁, Rare / 稀有, 栏位: 手饰, , 距重生点 32 格以内时，受到的任意伤害降低 40%。, 距重生点超过 256 格时，受到的伤害增加 10%。, 两者之间无额外效果，同类饰品效果不叠加。, , 仅佩戴时生效；跨维度视为远离重生点。, 未设置个人重生点时，以主世界出生点为准。, 一方楼阁藏于掌，万里归途系于心。, 可能有用的饰品, 第 3 / 5 页 · 滚轮翻页]
+stage=scroll
+capture=07-middle-page pixels=1440x900
+stage=pages
+page=4/5 text=[融合饰品, 天使神的祝福, 栏位: 护符, 第 4 / 5 页 · 滚轮翻页]
+stage=scroll
+capture=07b-fourth-page pixels=1440x900
+stage=pages
+page=5/5 text=[融合饰品, 星界项链, 栏位: 项链, §7造成伤害无视目标一定护甲值, 第 5 / 5 页 · 滚轮翻页]
+stage=curios-open
+capture=08-last-page pixels=1440x900
+stage=equip
+visible eligible Curios slots=[necklace, hands, hands, ring, ring, belt, charm, charm]
+stage=confirm-equip
+stage=equipped
+server equipped all five in ring max health=30.0 mayfly=true
+stage=finish
+capture=09-equipped pixels=1440x900
+PASS four normal menu output clicks, four server confirmations, five tooltip pages, Curios equip and eleven screenshots.

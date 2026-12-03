@@ -1,0 +1,19 @@
+[20:41:27] [main/WARN] [minecraft/Pack]: Missing metadata in pack mod:icc_wearable_probe
+[20:41:27] [main/WARN] [minecraft/MinecraftServer]: Missing data pack mod:icc_wearable_probe
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE baseline empty glide=false water=false fire=false
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE single ringsofascension:ring_water_breathing active=true removed=true
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE single ringsofascension:ring_fire_resistance active=true removed=true
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE raw elytra source_lookup=true caelus=ALLOW 
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE single elytra source_and_caelus_allow=true after_removal=false
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE single totem saved=true health=1.0 charm_slot_empty=true
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE first_pair slot=ring source_lookup=false caelus=DEFAULT water=true
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE first_pair slot=back source_lookup=false caelus=DEFAULT water=true
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE four_elytra slot=ring source_lookup=false caelus=DEFAULT
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE four slot=ring water=true fire=true source_and_caelus_allow=false remove_clean=true totem_saved=true hp=1.0 remaining=3 other_three_intact=true
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE four_elytra slot=back source_lookup=false caelus=DEFAULT
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE four slot=back water=true fire=true source_and_caelus_allow=false remove_clean=true totem_saved=true hp=1.0 remaining=3 other_three_intact=true
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE four_elytra slot=charm source_lookup=false caelus=DEFAULT
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE four slot=charm water=true fire=true source_and_caelus_allow=false remove_clean=true totem_saved=true hp=1.0 remaining=3 other_three_intact=true
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE linear rounds=31 leaves=32 order=OK data=OK item_packet=OK
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE balanced levels=8 actual_crafts=255 leaves=256 order=OK data=OK item_packet=OK
+[20:41:33] [Server thread/INFO] [de.in.pr.WearableProbe/]: WEARABLE_PROBE Finished all measurements

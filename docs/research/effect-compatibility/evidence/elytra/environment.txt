@@ -1,0 +1,16 @@
+Minecraft 1.20.1, Forge 47.4.20, Java 17.0.19, real survival client and its integrated server.
+Both runs use the same probe binary. The control omits only the Elytra Slot research adapter from this list.
+caelus-forge-3.2.0+1.20.1.jar
+charmofundying-forge-6.5.0+1.20.1.jar
+curios-forge-5.14.1+1.20.1.jar
+elytraslot-forge-6.4.4+1.20.1.jar
+iccs-elytra-flight-probe-0.1.jar
+iccs-elytra-slot-adapter-0.1.jar
+infinitecurios-1.20.1-1.0.0.jar
+RingsOfAscension-1.20.1-2.0.2.jar
+
+Adapter SHA-256 5E2F84AF235278B8BEC47949F3FE72FA27821D44CC90A46A44244D326D678D3A
+Probe SHA-256 B3FF77032447239677F8B07DE623DC3B645EB55A8863DD4B8E203BBDC8582116
+Release SHA-256 9FC0C08924EB886D07CAB8D7F5C170D51B62AAE1DF826896EF7D116F05A80859
+The adapter jar contains the mixin, its own config and mod metadata. ElytraFlightProbe.java is a separate client-only test fixture.
+Station ingredients and Curios slot placement are controlled by the fixture. A local Jump key press triggers flight; ordinary game ticks, packets and physics drive the session.

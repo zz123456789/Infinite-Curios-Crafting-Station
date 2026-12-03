@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.infinitecurios.research.elytra",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["ElytraFusionSlots"],
+  "injectors": { "defaultRequire": 1 }
+}

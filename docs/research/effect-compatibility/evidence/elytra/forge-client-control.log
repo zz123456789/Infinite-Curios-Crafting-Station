@@ -1,0 +1,14 @@
+ELYTRA_FLIGHT adapter=false real survival LocalPlayer + ServerPlayer, native Jump/Caelus packet
+ELYTRA_FLIGHT raw source=true equipped=true caelus=ALLOW render=true chest-conflict=rejected
+ELYTRA_FLIGHT raw measured serverMaxFlightTicks=62 clientFlyingSamples=60 horizontalZ=47.5 wear=[Wear[flightTick=20, damage=1], Wear[flightTick=40, damage=2], Wear[flightTick=60, damage=3]] finalDamage=3 source=true caelus=ALLOW
+ELYTRA_FLIGHT raw removed both flight states=false, source=false, Caelus=DEFAULT, persisted wear
+ELYTRA_FLIGHT fused-back source=false equipped=true caelus=DEFAULT render=false chest-conflict=rejected
+ELYTRA_FLIGHT fused-back measured serverMaxFlightTicks=0 clientFlyingSamples=0 horizontalZ=-0.2 wear=[] finalDamage=0 source=false caelus=DEFAULT
+ELYTRA_FLIGHT fused-back removed both flight states=false, source=false, Caelus=DEFAULT, persisted wear
+ELYTRA_FLIGHT fused-ring source=false equipped=true caelus=DEFAULT render=false chest-conflict=rejected
+ELYTRA_FLIGHT fused-ring measured serverMaxFlightTicks=0 clientFlyingSamples=0 horizontalZ=0.0 wear=[] finalDamage=0 source=false caelus=DEFAULT
+ELYTRA_FLIGHT fused-ring removed both flight states=false, source=false, Caelus=DEFAULT, persisted wear
+ELYTRA_FLIGHT fragile-ring source=false equipped=true caelus=DEFAULT render=false chest-conflict=rejected
+ELYTRA_FLIGHT fragile-ring measured serverMaxFlightTicks=0 clientFlyingSamples=0 horizontalZ=0.0 wear=[] finalDamage=430 source=false caelus=DEFAULT
+ELYTRA_FLIGHT fragile-ring removed both flight states=false, source=false, Caelus=DEFAULT, persisted wear
+ELYTRA_FLIGHT PASS

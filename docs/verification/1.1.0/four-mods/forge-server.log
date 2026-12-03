@@ -1,0 +1,120 @@
+2026-12-02 22:59:17,638 main WARN Advanced terminal features are not available in this environment
+[22:59:17] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.10, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[22:59:17] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.19 by Oracle Corporation; OS Windows 11 arch amd64 version 10.0
+[22:59:17] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[22:59:17] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/E:/mod_craft/Infinite%20Curios%20Crafting%20Station/build/four-mixed-110/server/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[22:59:18] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file E:\mod_craft\Infinite Curios Crafting Station\build\four-mixed-110\server\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.10\fmlcore-1.20.1-47.4.10.jar is missing mods.toml file
+[22:59:18] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file E:\mod_craft\Infinite Curios Crafting Station\build\four-mixed-110\server\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.10\javafmllanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[22:59:18] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file E:\mod_craft\Infinite Curios Crafting Station\build\four-mixed-110\server\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.10\lowcodelanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[22:59:18] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file E:\mod_craft\Infinite Curios Crafting Station\build\four-mixed-110\server\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.10\mclanguage-1.20.1-47.4.10.jar is missing mods.toml file
+[22:59:18] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[22:59:19] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[22:59:19] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[22:59:19] [main/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER
+[22:59:19] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/screens/Screen (java.lang.RuntimeException: Attempted to load class net/minecraft/client/gui/screens/Screen for invalid dist DEDICATED_SERVER)
+[22:59:19] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.gui.screens.Screen was not found relics.mixins.json:ScreenMixin
+[22:59:20] [main/WARN] [mixin/]: Error loading class: artifacts/forge/platform/ForgePlatformHelper (java.lang.ClassNotFoundException: artifacts.forge.platform.ForgePlatformHelper)
+[22:59:20] [main/WARN] [mixin/]: Error loading class: com/illusivesoulworks/elytraslot/ElytraSlotCommonMod (java.lang.ClassNotFoundException: com.illusivesoulworks.elytraslot.ElytraSlotCommonMod)
+[22:59:20] [main/WARN] [mixin/]: Error loading class: com/mojang/blaze3d/platform/InputConstants$Key (java.lang.ClassNotFoundException: com.mojang.blaze3d.platform.InputConstants$Key)
+[22:59:21] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[22:59:25] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[22:59:25] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.10, for MC 1.20.1 with MCP 20230612.114412
+[22:59:25] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.10 Initialized
+[22:59:25] [modloading-worker-0/INFO] [be.fl.ex.ExpandAbility/]: ExpandAbility here, who dis?
+[22:59:26] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[22:59:26] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.ConnectException: null
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:897) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:142) ~[fmlcore-1.20.1-47.4.10.jar%23126!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:180) ~[fmlcore-1.20.1-47.4.10.jar%23126!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {re:mixin}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:117) ~[fmlcore-1.20.1-47.4.10.jar%23126!/:?] {}
+Caused by: java.net.ConnectException
+	at jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1107) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:203) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:842) ~[?:?] {}
+Caused by: java.nio.channels.ClosedChannelException
+	at sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:187) ~[java.net.http:?] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:569) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:189) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:842) ~[?:?] {}
+[22:59:27] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[22:59:28] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/E:/mod_craft/Infinite%20Curios%20Crafting%20Station/build/four-mixed-110/server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23125!/assets/.mcassetsroot' uses unexpected schema
+[22:59:28] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/E:/mod_craft/Infinite%20Curios%20Crafting%20Station/build/four-mixed-110/server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23125!/data/.mcassetsroot' uses unexpected schema
+[22:59:28] [main/WARN] [minecraft/Pack]: Missing metadata in pack mod:icc_four_mod_probe
+[22:59:28] [main/WARN] [minecraft/MinecraftServer]: Missing data pack mod:icc_four_mod_probe
+[22:59:30] [main/INFO] [minecraft/RecipeManager]: Loaded 19 recipes
+[22:59:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/resonant_heart: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:59:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/woundbearer: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:59:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/dying_star: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:59:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/titans_mark: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:59:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/shrinking_veil: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:59:30] [main/ERROR] [minecraft/ServerAdvancementManager]: Parsing error loading custom advancement nameless_trinkets:obtain/unknown_fragment: Unsupported icon type, currently only items are supported (add 'item' key)
+[22:59:30] [main/INFO] [minecraft/AdvancementList]: Loaded 2199 advancements
+[22:59:30] [main/INFO] [to.th.cu.Curios/]: Loaded 16 curio slots
+[22:59:30] [main/INFO] [to.th.cu.Curios/]: Loaded 1 curio entities
+[22:59:30] [main/INFO] [botania/]: Loaded 30 Loonium configurations
+[22:59:31] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[22:59:31] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[22:59:31] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[22:59:31] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[22:59:31] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:0
+[22:59:31] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[22:59:31] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[22:59:31] [Botania Contributor Fanciness Thread/INFO] [botania/]: Could not load live contributors list. Either you're offline or GitHub is down. Loading bundled copy.
+[22:59:31] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[22:59:32] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[22:59:32] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[22:59:32] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[22:59:33] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 12%
+[22:59:33] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 1787 ms
+[22:59:33] [Server thread/INFO] [minecraft/DedicatedServer]: Done (1.971s)! For help, type "help"
+[22:59:33] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[22:59:33] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD versions [infinitecurios=1.1.0, curios=5.14.1+1.20.1, botania=1.20.1-454-FORGE, relics=0.8.0.13, nameless_trinkets=1.20.1-1.8.5, cataclysm=3.31]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD empty physical=0 mana=0->0 beliefBefore=true result=Effects[bursts=0, manaSpent=0, providers=0, cast=false, invisible=false, powderSnow=false]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD four separate physical=4 mana=500->380 beliefBefore=true result=Effects[bursts=1, manaSpent=120, providers=1, cast=true, invisible=true, powderSnow=true]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD raw removed physical=0 mana=0->0 beliefBefore=true result=Effects[bursts=0, manaSpent=0, providers=0, cast=false, invisible=false, powderSnow=false]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD tableTake=1 inputsCleared=true leaves=2
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD tableTake=2 inputsCleared=true leaves=3
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD tableTake=3 inputsCleared=true leaves=4
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD fused ring physical=1 mana=500->380 beliefBefore=true result=Effects[bursts=1, manaSpent=120, providers=1, cast=true, invisible=true, powderSnow=true]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD removed ring physical=0 mana=0->0 beliefBefore=true result=Effects[bursts=0, manaSpent=0, providers=0, cast=false, invisible=false, powderSnow=false]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD fused necklace physical=1 mana=380->260 beliefBefore=false result=Effects[bursts=1, manaSpent=120, providers=1, cast=true, invisible=true, powderSnow=true]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD removed necklace physical=0 mana=0->0 beliefBefore=true result=Effects[bursts=0, manaSpent=0, providers=0, cast=false, invisible=false, powderSnow=false]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD fused head physical=1 mana=260->140 beliefBefore=true result=Effects[bursts=1, manaSpent=120, providers=1, cast=true, invisible=true, powderSnow=true]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD removed head physical=0 mana=0->0 beliefBefore=true result=Effects[bursts=0, manaSpent=0, providers=0, cast=false, invisible=false, powderSnow=false]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD fused feet physical=1 mana=140->20 beliefBefore=false result=Effects[bursts=1, manaSpent=120, providers=1, cast=true, invisible=true, powderSnow=true]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD removed feet physical=0 mana=0->0 beliefBefore=true result=Effects[bursts=0, manaSpent=0, providers=0, cast=false, invisible=false, powderSnow=false]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD saves=2 takes=3 manaRemaining=20 beliefState=true order=[botania:mana_ring, relics:holy_locket, nameless_trinkets:blindfold, cataclysm:sturdy_boots]
+[22:59:33] [Server thread/INFO] [ev.fo.FourModProbe/]: FOUR_MOD_PASS
+[22:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[22:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[22:59:33] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[22:59:34] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:59:34] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[22:59:34] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[22:59:34] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[22:59:34] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[22:59:34] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[22:59:34] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

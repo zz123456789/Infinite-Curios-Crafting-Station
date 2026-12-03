@@ -1,0 +1,7 @@
+[20:42:15] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=standalone_ring worldTick=1 effect=minecraft:fire_resistance nextRoll=2401 remaining=2400 activeDuration=2400 amp=0 activeCount=1
+[20:42:15] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=standalone_removed worldTick=6 effect=minecraft:fire_resistance nextRoll=2401 remaining=2395 activeDuration=0 amp=-1 activeCount=0
+[20:42:16] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_in_ring worldTick=9 effect=minecraft:fire_resistance nextRoll=2401 remaining=2392 activeDuration=2392 amp=0 activeCount=1
+[20:42:16] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_removed_ring worldTick=13 effect=minecraft:fire_resistance nextRoll=2401 remaining=2388 activeDuration=0 amp=-1 activeCount=0
+[20:42:16] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_in_charm worldTick=16 effect=minecraft:fire_resistance nextRoll=2401 remaining=2385 activeDuration=2385 amp=0 activeCount=1
+[20:42:16] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_SAMPLE state=fusion_removed_charm worldTick=21 effect=minecraft:fire_resistance nextRoll=2401 remaining=2380 activeDuration=0 amp=-1 activeCount=0
+[20:42:16] [Server thread/INFO] [ev.ra.RandomRingProbe/]: RANDOM_RING_PROBE_PASS

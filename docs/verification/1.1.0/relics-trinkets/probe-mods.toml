@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="icc_relic_trinket_probe"
+version="1.0"
+displayName="Relics and Nameless Trinkets comparison"
+[[dependencies.icc_relic_trinket_probe]]
+modId="infinitecurios"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.icc_relic_trinket_probe]]
+modId="relics"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+
